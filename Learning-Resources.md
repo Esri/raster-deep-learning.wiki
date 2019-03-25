@@ -1,1 +1,2 @@
 This lesson could help you to get started with Deep Learning in ArcGIS Pro: "[Use Deep Learning to Assess Palm Tree Health](https://learn.arcgis.com/en/projects/use-deep-learning-to-assess-palm-tree-health/)". 
+* To download the data for this lesson, please following instructions in "["Getting the data"](https://learn.arcgis.com/en/projects/use-deep-learning-to-assess-palm-tree-health/lessons/create-training-samples.htm)" Section.
